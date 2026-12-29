@@ -8,33 +8,19 @@
 *{box-sizing:border-box}
 body{margin:0;background:#fff8ed;color:#29352d;font-family:Tahoma,Arial,sans-serif}
 header{background:linear-gradient(120deg,#125b4b,#239b78 55%,#f2a13c);color:white;padding:34px 6vw 38px;border-radius:0 0 30px 30px}
-h1{font-size:clamp(30px,6vw,46px);margin:10px 0}
-header p{line-height:1.9;margin:0}
-.wrap{max-width:900px;margin:auto;padding:27px 18px}
-.intro{text-align:center;margin-bottom:24px}
-.intro h2{color:#176b58}
-.intro p{line-height:1.8}
+h1{font-size:clamp(30px,6vw,46px);margin:10px 0} header p{line-height:1.9;margin:0}
+.wrap{max-width:900px;margin:auto;padding:27px 18px}.intro{text-align:center;margin-bottom:24px}.intro h2{color:#176b58}.intro p{line-height:1.8}
 .product{max-width:590px;margin:auto;background:white;border:3px solid #f2a13c;border-radius:24px;overflow:hidden;box-shadow:0 14px 34px #7c4a1b25}
 .offer{background:linear-gradient(100deg,#d92e28,#f06b32);color:white;text-align:center;padding:13px 10px;font-size:clamp(22px,5vw,30px);font-weight:900}
-.visual{background:linear-gradient(135deg,#d9f3e7,#fff0cf 55%,#ffe0d5);padding:24px 16px;text-align:center;color:#176b58}
-.stack{display:flex;flex-direction:column;align-items:center;gap:7px;margin:0 auto 12px}
-.box{height:37px;border:5px solid #064e43;border-top-width:8px;border-radius:8px 8px 13px 13px;background:#ffffffa8;box-shadow:0 5px 8px #174d3b25}
-.box:nth-child(1){width:42%}.box:nth-child(2){width:52%}.box:nth-child(3){width:62%}.box:nth-child(4){width:73%}.box:nth-child(5){width:84%}
-.visual strong{display:block;font-size:20px;margin-top:8px}
-.details{padding:21px}
-.details h3{color:#176b58;margin:0 0 12px;font-size:23px}
-.details p{line-height:1.9}
+.product-photo{display:block;width:100%;height:auto;max-height:760px;object-fit:contain;background:#f5f1e8}
+.details{padding:21px}.details h3{color:#176b58;margin:0 0 12px;font-size:23px}.details p{line-height:1.9}
 .tag{background:#fff0cf;color:#7c4a1b;border:1px solid #f1cf88;border-radius:20px;padding:8px 13px;display:inline-block;font-size:14px;font-weight:bold;margin:4px 0}
 .delivery{background:#e0f5e9;color:#126447;border:1px solid #a8dfc3;border-radius:20px;padding:8px 13px;display:inline-block;font-size:14px;font-weight:bold;margin:4px 0}
-.prices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
-.price{background:#fff1e8;border:2px solid #e34a36;border-radius:15px;text-align:center;padding:14px 8px;color:#9b241e}
-.price.best{background:#fff4c9;border-color:#e7a72f;color:#713b09}
-.price b{display:block;font-size:clamp(24px,5vw,34px);margin:5px 0}
-.price small{font-weight:bold}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.price{background:#fff1e8;border:2px solid #e34a36;border-radius:15px;text-align:center;padding:14px 8px;color:#9b241e}.price.best{background:#fff4c9;border-color:#e7a72f;color:#713b09}
+.price b{display:block;font-size:clamp(24px,5vw,34px);margin:5px 0}.price small{font-weight:bold}
 .deal{margin:12px 0;background:#fff4df;border:2px dashed #e99a31;color:#9b3b20;border-radius:15px;text-align:center;padding:12px;font-weight:900;font-size:18px}
 a.order{display:block;text-align:center;text-decoration:none;width:100%;border-radius:13px;background:linear-gradient(100deg,#15966b,#087e65);color:white;padding:16px;font-size:17px;font-weight:bold;margin-top:12px}
-.note{text-align:center;color:#68756c;font-size:13px;margin:22px}
-footer{text-align:center;background:#e5f3e9;padding:22px;line-height:1.9;color:#245542;border-top:4px solid #f0a64b}
+.note{text-align:center;color:#68756c;font-size:13px;margin:22px}footer{text-align:center;background:#e5f3e9;padding:22px;line-height:1.9;color:#245542;border-top:4px solid #f0a64b}
 @media(max-width:390px){.prices{grid-template-columns:1fr}}
 </style>
 </head>
@@ -44,7 +30,7 @@ footer{text-align:center;background:#e5f3e9;padding:22px;line-height:1.9;color:#
 <section class="intro"><h2>منتجاتنا | Our products</h2><p>اكتشف منتجات عملية وعصرية لمطبخك.</p></section>
 <article class="product">
 <div class="offer">🔥 عرض خاص — لا تفوّت الفرصة! 🔥</div>
-<div class="visual"><div class="stack"><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div></div><strong>علب حفظ الطعام SUPER BOX</strong><span>أحجام متعددة · أغطية محكمة</span></div>
+<img class="product-photo" src="images/super-box-product.jpg" alt="علب حفظ الطعام Super Box الشفافة بأغطية خضراء، بأحجام متعددة">
 <div class="details">
 <h3>علب حفظ الطعام — Super Box</h3>
 <p>علب شفافة بأغطية خضراء، متوفرة بأحجام متعددة لتنظيم وحفظ الطعام في مطبخك.</p>
@@ -56,10 +42,7 @@ footer{text-align:center;background:#e5f3e9;padding:22px;line-height:1.9;color:#
 <span class="tag">📍 متوفر في وهران · Available in Oran</span><br>
 <span class="delivery">🚚 التوصيل متوفر · Delivery available</span>
 <a class="order" href="https://wa.me/213553677770?text=مرحباً،%20أريد%20طلب%20علب%20حفظ%20الطعام%20Super%20Box.%20قطعة%20واحدة%20500%20دج%20أو%203%20قطع%201700%20دج.">اطلب عبر واتساب | Order on WhatsApp</a>
-</div>
-</article>
+</div></article>
 <p class="note">الأسعار بالدينار الجزائري · Prices in Algerian dinars (DZD).</p>
-</main>
-<footer>My Kitchen | كوزينتي<br>التوصيل متوفر في وهران · Delivery available in Oran</footer>
-</body>
-</html>
+</main><footer>My Kitchen | كوزينتي<br>التوصيل متوفر في وهران · Delivery available in Oran</footer>
+</body></html>
